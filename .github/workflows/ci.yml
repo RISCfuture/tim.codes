@@ -24,9 +24,9 @@ jobs:
           cp src/i18n/strings/base/private.deploy.ts src/i18n/strings/base/private.ts
           cp src/i18n/strings/en/private.deploy.ts src/i18n/strings/en/private.ts
       - name: Set up pnpm
-        uses: pnpm/action-setup@v6.1.0
+        uses: pnpm/action-setup@v6.1.1
       - name: Set up Node.js
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
           cache: pnpm
           node-version-file: .nvmrc
@@ -45,9 +45,9 @@ jobs:
           cp src/i18n/strings/base/private.deploy.ts src/i18n/strings/base/private.ts
           cp src/i18n/strings/en/private.deploy.ts src/i18n/strings/en/private.ts
       - name: Set up pnpm
-        uses: pnpm/action-setup@v6.1.0
+        uses: pnpm/action-setup@v6.1.1
       - name: Set up Node.js
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
           cache: pnpm
           node-version-file: .nvmrc
@@ -79,9 +79,9 @@ jobs:
           cp src/i18n/strings/base/private.deploy.ts src/i18n/strings/base/private.ts
           cp src/i18n/strings/en/private.deploy.ts src/i18n/strings/en/private.ts
       - name: Set up pnpm
-        uses: pnpm/action-setup@v6.1.0
+        uses: pnpm/action-setup@v6.1.1
       - name: Set up Node.js
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
           cache: pnpm
           node-version-file: .nvmrc
